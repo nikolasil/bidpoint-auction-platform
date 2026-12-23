@@ -1,4 +1,4 @@
-FROM node:16.13.1-alpine AS build
+FROM node:26.15.1-alpine AS build
 COPY . .
 RUN npm install
 RUN npm run build
