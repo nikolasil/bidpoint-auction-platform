@@ -3,7 +3,7 @@ COPY . .
 RUN npm install
 RUN npm run build
 
-FROM nginx:1.21.0-alpine AS runtime
+FROM nginx:1.31.0-alpine AS runtime
 COPY --from=build /build /usr/share/nginx/html
 COPY nginx.conf /etc/nginx/conf.d/default.conf
 EXPOSE 3000
