@@ -3,8 +3,8 @@
   "version": "0.1.0",
   "private": true,
   "dependencies": {
-    "@emotion/react": "^11.9.3",
-    "@emotion/styled": "^11.9.3",
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
     "@mui/icons-material": "^5.8.4",
     "@mui/lab": "^5.0.0-alpha.91",
     "@mui/material": "^5.8.7",
@@ -12,11 +12,11 @@
     "@reduxjs/toolkit": "^1.8.3",
     "axios": "^0.27.2",
     "eslint-config-react-app": "^7.0.1",
-    "formik": "^2.2.9",
-    "leaflet": "^1.7.1",
-    "moment": "^2.29.4",
+    "formik": "^2.4.9",
+    "leaflet": "^1.9.4",
+    "moment": "^2.31.0",
     "react": "^18.1.0",
-    "react-countdown": "^2.3.2",
+    "react-countdown": "^2.3.6",
     "react-dom": "^18.1.0",
     "react-leaflet": "^4.1.0",
     "react-redux": "^8.0.2",
@@ -27,7 +27,7 @@
     "yup": "^0.32.11"
   },
   "devDependencies": {
-    "react-scripts": "5.0.0"
+    "react-scripts": "5.0.1"
   },
   "scripts": {
     "start": "react-scripts start",
