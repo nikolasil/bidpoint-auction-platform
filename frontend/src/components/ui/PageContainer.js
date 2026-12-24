@@ -1,6 +1,5 @@
 import React, { useRef, useEffect, useState } from 'react';
 import { Box, Container } from '@mui/material';
-import { FormControlUnstyledContext } from '@mui/base';
 
 function isOverflowActive(element) {
   return (
